@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "id": "UC_TEST_CHANNEL_ID",
+      "snippet": {
+        "title": "Kenh Test ETL",
+        "publishedAt": "2020-01-01T00:00:00Z"
+      },
+      "statistics": {
+        "viewCount": "1234567",
+        "subscriberCount": "150000",
+        "videoCount": "500"
+      }
+    }
+  ]
+}

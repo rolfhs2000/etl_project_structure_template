@@ -1,0 +1,1 @@
+requests pandas requests-mock python-dotenv
